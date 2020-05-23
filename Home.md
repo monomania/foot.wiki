@@ -11,8 +11,8 @@
   | GOSUMDB=sum.golang.google.cn     |包的哈希值校验地址|
   
 * 导入项目到[JetBrains GoLand](https://www.jetbrains.com/go/)并启用go mod
-  >> ![](https://oscimg.oschina.net/oscnet/265bf76794ead3bac4c19a38dc4dbbe8bbb.png "go mod")
-* 下载资源包
+  >> ![](https://images.gitee.com/uploads/images/2020/0523/031828_b9ed0677_1880617.png "go mod")
+  * 或可手动下载资源包
     ```
       cd ./foot-api && go mod tidy
       cd ../foot-core && go mod tidy
@@ -48,8 +48,10 @@
 4. FC002AnalyApplication 分析得出推荐列表
 ~~~
 ## 打包部署
-~~~
-1.运行build_linux.bat 进行打包
-2.FOOT000 auto        启动
-~~~
- 
+* 编译打包  
+![]( http://aoe5188.gitee.io/foot/assets/project/10001build.png "build")
+* 压缩编译后的文件,并上传  
+![]( http://aoe5188.gitee.io/foot/assets/project/10002upload.png "upload")
+* 上传到服务器后,Terminal Record  
+[![asciicast](https://asciinema.org/a/333043.svg)](https://asciinema.org/a/333043)
+***
