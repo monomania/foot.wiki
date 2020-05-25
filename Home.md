@@ -1,4 +1,13 @@
-
+## 打包部署
+* 编译打包  
+![]( http://aoe5188.gitee.io/foot/assets/project/10001build.png "build")
+* 压缩编译后的文件,并上传  
+![]( http://aoe5188.gitee.io/foot/assets/project/10002upload.png "upload")
+* 上传到服务器后,Terminal Record  
+[![asciicast](https://asciinema.org/a/333043.svg)](https://asciinema.org/a/333043)
+***
+千万不要在早上10点这前尝试哦,你知道为什么吗？欢迎来告诉我.
+***
 * 配置环境
   * 安装 go
     * 配置GOPATH
@@ -47,11 +56,3 @@
 3. FS000Application.go 运行数据爬虫
 4. FC002AnalyApplication 分析得出推荐列表
 ~~~
-## 打包部署
-* 编译打包  
-![]( http://aoe5188.gitee.io/foot/assets/project/10001build.png "build")
-* 压缩编译后的文件,并上传  
-![]( http://aoe5188.gitee.io/foot/assets/project/10002upload.png "upload")
-* 上传到服务器后,Terminal Record  
-[![asciicast](https://asciinema.org/a/333043.svg)](https://asciinema.org/a/333043)
-***
