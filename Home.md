@@ -8,6 +8,8 @@
 ***
 千万不要在早上11点之前尝试哦,你知道为什么吗？.
 ***
+
+# 本地调试运行
 * 配置环境
   * 安装 go
     * 配置GOPATH
@@ -49,7 +51,7 @@
   *  FOOT000CmdApplication.go   windows入口（主要使用）
   *  FS000Application.go        运行数据爬虫
 
-## 本地调试运行
+## 运行
 ~~~
 1. 创建数据库foot
 2. FC001DBInitApplication.go  同步数据库表
