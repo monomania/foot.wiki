@@ -6,7 +6,7 @@
 * 上传到服务器后,Terminal Record  
 [![asciicast](https://asciinema.org/a/333043.svg)](https://asciinema.org/a/333043)
 ***
-千万不要在早上10点这前尝试哦,你知道为什么吗？欢迎来告诉我.
+千万不要在早上11点之前尝试哦,你知道为什么吗？.
 ***
 * 配置环境
   * 安装 go
